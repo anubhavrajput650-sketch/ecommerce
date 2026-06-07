@@ -1,0 +1,28 @@
+/*!*************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ../../node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[13].oneOf[12].use[2]!../../node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[13].oneOf[12].use[3]!./src/app/globals.css ***!
+  \*************************************************************************************************************************************************************************************************************************************************************************/
+:root{
+  --bg:#0f1115;
+  --panel:#151922;
+  --muted:#98a2b3;
+  --text:#e6e8ee;
+  --brand:#ff9900;
+}
+
+*{box-sizing:border-box}
+body{margin:0; background:var(--bg); color:var(--text); font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;}
+
+a{color:inherit}
+
+.container{max-width:1120px; margin:0 auto; padding:0 16px}
+
+.card{background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.08); border-radius:14px}
+
+.button{background:var(--brand); color:#0b0c10; border:none; border-radius:10px; padding:10px 14px; font-weight:700; cursor:pointer}
+.button:disabled{opacity:0.6; cursor:not-allowed}
+
+.input{width:100%; padding:10px 12px; border-radius:10px; border:1px solid rgba(255,255,255,0.12); background:rgba(255,255,255,0.04); color:var(--text)}
+
+.badge{display:inline-flex; align-items:center; gap:6px; padding:4px 10px; border-radius:999px; background:rgba(255,153,0,0.12); border:1px solid rgba(255,153,0,0.25); color:var(--brand)}
+
+

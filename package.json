@@ -1,0 +1,14 @@
+{
+  "name": "ecommerce",
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w @ecommerce/web & npm run dev -w @ecommerce/api",
+    "build": "npm run build -w @ecommerce/web && npm run build -w @ecommerce/api",
+    "start": "npm run start -w @ecommerce/api & npm run start -w @ecommerce/web",
+    "lint": "npm run lint -w @ecommerce/web && npm run lint -w @ecommerce/api"
+  }
+}
+
